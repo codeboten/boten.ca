@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Collector Showcase: Tranform Processor"
+title:  "Collector Showcase: Transform Processor"
 author: alex
 categories: [ opentelemetry, collector ]
 image: assets/images/showcase-3.png
